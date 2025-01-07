@@ -33,5 +33,5 @@
 - Week 1 
     - [리팩토링 그라운드 룰 정하기](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9)
     - [250106 리팩토링 계획 정하기](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/250106-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D-%EC%A0%95%ED%95%98%EA%B8%B0)
-    - [250106 스터디 만들기] (https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/250106-%EC%8A%A4%ED%84%B0%EB%94%94-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+    - [250106 스터디 만들기](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/250106-%EC%8A%A4%ED%84%B0%EB%94%94-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 </details>
