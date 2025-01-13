@@ -47,5 +47,6 @@
     - [250108 백로그 추가 및 코드 유지보수성 개선점 파악](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/250108-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%B6%94%EA%B0%80-%EB%B0%8F-%EC%BD%94%EB%93%9C-%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%EC%84%B1-%EA%B0%9C%EC%84%A0%EC%A0%90-%ED%8C%8C%EC%95%85)
     - [250108 Entity와 DTO](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/250108-Entity%EC%99%80-DTO)
     - [250110 리팩토링 계획 구체화](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/250110-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D-%EA%B5%AC%EC%B2%B4%ED%99%94)
-
+- Week 2
+- [리팩토링 2주차](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 </details>
