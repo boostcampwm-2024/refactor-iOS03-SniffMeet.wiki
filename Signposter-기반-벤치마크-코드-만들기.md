@@ -80,7 +80,7 @@ OSSignposter를 한번 래핑하고 ID를 자동으로 생성해주는 역할을
 
 - 기존에 존재하는 로그 시스템이 있기 때문에 통합
 
-![Screenshot 2025-01-17 at 10.48.21 AM.png](Signposter%20%E1%84%80%E1%85%B5%E1%84%87%E1%85%A1%E1%86%AB%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%91%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AF%20%E1%84%89%E1%85%AE%20%E1%84%8B%E1%85%B5%E1%86%BB%E1%84%80%E1%85%A6%20%E1%84%86%E1%85%A1%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%80%E1%85%B5%204b5b250096e14d309519b3a29e2ba1b2/Screenshot_2025-01-17_at_10.48.21_AM.png)
+<img width="2032" alt="Screenshot 2025-01-17 at 10 53 02 AM" src="https://github.com/user-attachments/assets/0d2428b0-580f-4212-b31b-db3bf3f8691e" />
 
 ## 레퍼런스
 
