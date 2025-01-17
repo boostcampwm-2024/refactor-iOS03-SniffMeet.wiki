@@ -16,21 +16,12 @@
 <details>
     <summary> 개발일지 </summary>
 
-- 배현진 
-    - [메모리 사용량 측정](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EB%9F%89-%EC%B8%A1%EC%A0%95)
-    - [비동기 태스크](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%83%9C%EC%8A%A4%ED%81%AC)
-- 윤지성
-    - [네트워크 사용량 측정](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/CPU,-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%82%AC%EC%9A%A9%EB%9F%89-%EC%B8%A1%EC%A0%95)
-    - [비동기 태스크](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%83%9C%EC%8A%A4%ED%81%AC)
-    - [Persistance layer 추상화 리팩토링 ](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/Persistance-layer-%EC%B6%94%EC%83%81%ED%99%94-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
-- 최진원 
-    - [네트워크 사용량 측정](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/CPU,-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%82%AC%EC%9A%A9%EB%9F%89-%EC%B8%A1%EC%A0%95)
-    - [비동기 태스크](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%83%9C%EC%8A%A4%ED%81%AC)
-    - [에러 핸들링](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81)
-- 허혜민 
-    - [메모리 사용량 측정](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EB%9F%89-%EC%B8%A1%EC%A0%95) 
-    - [비동기 태스크](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%83%9C%EC%8A%A4%ED%81%AC)
-    - [Supabase-Pagination](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/Supabase-Pagination)
+- [메모리 사용량 측정](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EB%9F%89-%EC%B8%A1%EC%A0%95)
+- [네트워크 사용량 측정](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/CPU,-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%82%AC%EC%9A%A9%EB%9F%89-%EC%B8%A1%EC%A0%95)
+- [비동기 태스크](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%83%9C%EC%8A%A4%ED%81%AC)
+- [Persistance layer 추상화 리팩토링 ](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/Persistance-layer-%EC%B6%94%EC%83%81%ED%99%94-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
+- [에러 핸들링](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81)
+- [Supabase-Pagination](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/Supabase-Pagination)
 
 </details>
 
