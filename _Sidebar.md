@@ -47,3 +47,5 @@
 - Week 2
     - [리팩토링 2주차](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 </details>
+
+# 🗂️ 릴리즈 노트
