@@ -46,9 +46,9 @@
     - [250110 리팩토링 계획 구체화](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/250110-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D-%EA%B5%AC%EC%B2%B4%ED%99%94)
 - Week 2
     - [리팩토링 2주차](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
-</details>
 - Week 3
     - [리팩토링 3주차](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-3%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+</details>
 
 # 🗂️ 릴리즈 노트
 - [2주차 릴리즈 노트](https://github.com/boostcampwm-2024/refactor-iOS03-SniffMeet/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8)
