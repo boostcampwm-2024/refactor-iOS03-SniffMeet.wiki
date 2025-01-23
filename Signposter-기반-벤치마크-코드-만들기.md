@@ -5,12 +5,7 @@
 ## 소요 시간
 
 ### SNMLogger 내부에 구현할 것인가?
-
-SRP 측면: 분리하는 게 좋아보인다. 
-
-최진원: 솔직히 구현할거 크게 없어보이는데… 따로 해도 될 듯?
-
-허혜민:
+SRP 측면에서 분리하는 게 좋아보인다.
 
 ```swift
 private static let logger: Logger = Logger(subsystem: "SniffMeet", category: "SNMLogger"
@@ -24,31 +19,10 @@ private static let logger: Logger = Logger(subsystem: "SniffMeet.측정용", cat
 
 start/end point 메서드 vs 클로저
 
-- 동기로 작동하지 않잖아요… 그래서 start end가 되게 부정확할수도 있다고 생각했음
+- 현재 앱 코드가 동기식으로 작동하지 않으니까 start end가 되게 부정확할수도 있다고 생각한다.
 - start / end point의 문제
     - 하나의 메서드에서 여러 개의 start end 짝이 있으면 어떻게 짝지어 줄 수 있을까?
         - 이름(identifier) 붙여주기
-
-```swift
-// start - end 짝을 어떻게 구분할까? 
-start()
-Task {
-start()
-code… 
-end()
-}
-end()
-```
-
-- 클로저
-    - 가독성 문제
-    - 캡처 문제
-
-```swift
-timeMeasure(Task → ()) {
-
-}
-```
 
 ## 최종 코드
 
